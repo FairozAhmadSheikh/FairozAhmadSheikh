@@ -50,8 +50,6 @@ class FairozAhmadSheikh:
 
 <table>
 <tr>
-
-
 <td width="50%" valign="top">
 
 ### ✈️ TravelMate AI
@@ -59,41 +57,62 @@ class FairozAhmadSheikh:
 
 > *Plan smarter, travel better — AI agents handle your travel research and itinerary planning.*
 
-Built an **intelligent multi-agent travel planning application** using LangGraph and LLMs, orchestrating specialized AI agents for flight research, hotel discovery, itinerary planning, and personalized travel recommendations.
+Built an intelligent multi-agent travel planning application using LangGraph and LLMs to coordinate flight research, hotel discovery, itinerary planning, and personalized travel recommendations.
 
-**What's under the hood:**
-- 🤖 **Multi-agent architecture:** LangGraph orchestrates specialized agents for flight search, hotel research, itinerary planning, and final response generation.
-- ✈️ **Flight integration:** AviationStack API retrieves flight information for travel research.
-- 🏨 **Hotel discovery:** Tavily-powered web research gathers relevant hotel information and travel options.
-- 🧠 **LLM-powered reasoning:** Groq LLMs generate structured travel recommendations and coordinate intelligent planning workflows.
-- ⚡ **FastAPI backend:** REST APIs handle application requests and AI-powered travel planning workflows.
-- 🗄️ **PostgreSQL & SQLAlchemy:** Persist conversation state and manage application data.
-- 🌐 **Web interface:** Jinja2-powered frontend for interacting with the travel planning system.
-- 🚀 **Cloud deployment:** Deployed on Render for online accessibility.
+**Key Features:**
+- 🤖 Multi-agent orchestration using LangGraph.
+- ✈️ Flight information through AviationStack API.
+- 🏨 Hotel research using Tavily.
+- 🧠 LLM-powered reasoning with Groq.
+- ⚡ FastAPI backend with PostgreSQL and SQLAlchemy.
+- 🌐 Jinja2-based web interface.
+- 🚀 Deployed on Render.
 
-**Stack:** `Python` `LangGraph` `LangChain` `Groq` `FastAPI` `AviationStack` `Tavily` `PostgreSQL` `SQLAlchemy` `Jinja2` `Render`
+**Stack:** `Python` `LangGraph` `LangChain` `Groq` `FastAPI` `PostgreSQL` `SQLAlchemy` `AviationStack` `Tavily` `Render`
 
-[![Live](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=render&logoColor=white)](https://travelmate-3w7f.onrender.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/TravelMate)
+[![Live Demo](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=render&logoColor=white)](https://travelmate-3w7f.onrender.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/FairozAhmadSheikh/TravelMate)
 
 </td>
+<td width="50%" valign="top">
 
+### 🤖 SQLPilot AI
+**AI-Powered SQL Database Agent**
 
+> *Just ask. Let AI handle SQL!*
+
+An intelligent SQL database assistant that allows users to perform database operations using natural language without writing SQL queries manually.
+
+**Key Features:**
+- ➕ Create new database records.
+- 🔍 Retrieve and search existing records.
+- ✏️ Update database records.
+- 🗑️ Delete records using natural language.
+- 🧠 AI-powered SQL operations using Groq and LangChain.
+- 💬 Interactive chat interface built with Streamlit.
+- 🗄️ SQLite database integration.
+
+**Stack:** `Python` `LangChain` `LangGraph` `Groq` `SQLite` `Streamlit`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/FairozAhmadSheikh/SQLPilot-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🍔 Mini Food Vision
 **Food Image Classifier — 101 Classes**
 
 > *Show it a burger, it knows it's a burger.*
 
-CNN classifier trained on Food-101 with transfer learning achieving strong multi-class accuracy.
+CNN-based image classification project using transfer learning on the Food-101 dataset.
 
-**Stack:** `TensorFlow` `CNNs` `Transfer Learning`
+**Stack:** `Python` `TensorFlow` `CNNs` `Transfer Learning`
 
-[![Notebook](https://img.shields.io/badge/Notebook-Food_Vision-00ff88?style=for-the-badge&logo=jupyter&logoColor=black)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/Mini_Food_vision.ipynb)
+[![Notebook](https://img.shields.io/badge/Notebook-Food_Vision-181717?style=for-the-badge&logo=jupyter)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/Mini_Food_vision.ipynb)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧬 SkimLit
@@ -101,21 +120,15 @@ CNN classifier trained on Food-101 with transfer learning achieving strong multi
 
 > *Medical text, classified sentence by sentence.*
 
-Reproduced and improved a published NLP research paper on sequential sentence classification in medical abstracts.
+Reproduced a research paper on sequential sentence classification in medical abstracts using deep learning.
 
-**Stack:** `NLP` `Deep Learning` `TensorFlow`
+**Stack:** `Python` `NLP` `TensorFlow` `Deep Learning`
 
-[![Notebook](https://img.shields.io/badge/Notebook-SkimLit_NLP-00ff88?style=for-the-badge&logo=jupyter&logoColor=black)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/nlp_project/milestone_project_nlp.ipynb)
-
-</td>
-<td width="50%" valign="top">
-
-<!-- Available for next project -->
+[![Notebook](https://img.shields.io/badge/Notebook-SkimLit_NLP-181717?style=for-the-badge&logo=jupyter)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/nlp_project/milestone_project_nlp.ipynb)
 
 </td>
 </tr>
 </table>
-
 ---
 
 ## 🧰 Tech Stack
