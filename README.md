@@ -71,7 +71,7 @@ Built an intelligent multi-agent travel planning application using LangGraph and
 **Stack:** `Python` `LangGraph` `LangChain` `Groq` `FastAPI` `PostgreSQL` `SQLAlchemy` `AviationStack` `Tavily` `Render`
 
 [![Live Demo](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=render&logoColor=white)](https://travelmate-3w7f.onrender.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/FairozAhmadSheikh/TravelMate)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FairozAhmadSheikh/TravelMate)
 
 </td>
 <td width="50%" valign="top">
@@ -94,10 +94,12 @@ An intelligent SQL database assistant that allows users to perform database oper
 
 **Stack:** `Python` `LangChain` `LangGraph` `Groq` `SQLite` `Streamlit`
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/FairozAhmadSheikh/SQLPilot-AI)
+[![Live Demo](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=streamlit&logoColor=white)](https://sqlpilot.streamlit.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FairozAhmadSheikh/SQLPilot-AI)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -110,7 +112,7 @@ CNN-based image classification project using transfer learning on the Food-101 d
 
 **Stack:** `Python` `TensorFlow` `CNNs` `Transfer Learning`
 
-[![Notebook](https://img.shields.io/badge/Notebook-Food_Vision-181717?style=for-the-badge&logo=jupyter)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/Mini_Food_vision.ipynb)
+[![Notebook](https://img.shields.io/badge/Notebook-Food_Vision-181717?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/Mini_Food_vision.ipynb)
 
 </td>
 <td width="50%" valign="top">
@@ -124,12 +126,11 @@ Reproduced a research paper on sequential sentence classification in medical abs
 
 **Stack:** `Python` `NLP` `TensorFlow` `Deep Learning`
 
-[![Notebook](https://img.shields.io/badge/Notebook-SkimLit_NLP-181717?style=for-the-badge&logo=jupyter)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/nlp_project/milestone_project_nlp.ipynb)
+[![Notebook](https://img.shields.io/badge/Notebook-SkimLit_NLP-181717?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/FairozAhmadSheikh/DeepLearning_Bootcamp_with_Tensor_Flow/blob/main/nlp_project/milestone_project_nlp.ipynb)
 
 </td>
 </tr>
 </table>
----
 
 ## 🧰 Tech Stack
 
