@@ -78,59 +78,7 @@ Built an **intelligent multi-agent travel planning application** using LangGraph
 
 </td>
 
-<td width="50%" valign="top">
 
-### 💰 Insurance Premium Predictor
-**End-to-End ML-Powered Prediction System**
-
-> *Enter your details, get your insurance premium predicted instantly.*
-
-Built a complete **end-to-end machine learning web application** with dual frontend interfaces, a production FastAPI backend, Docker containerization, and AWS cloud deployment.
-
-**What's under the hood:**
-- 🔁 Full pipeline: data preprocessing → model training → REST API → containerization → cloud deployment
-- ⚡ **FastAPI** backend serving real-time predictions with Pydantic input validation
-- 🐳 **Dockerized** service deployed on **AWS** for scalable, environment-consistent production hosting
-- 🎛️ Dual frontends: **Flask** web app for browser-based interaction + **Streamlit** dashboard for analytical workflows
-- 🌐 Live and accessible via Vercel-hosted frontend
-
-**Stack:** `Python` `FastAPI` `Flask` `Streamlit` `Docker` `AWS` `Scikit-learn` `Vercel`
-
-[![Live](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=vercel&logoColor=white)](https://frontend-for-insurance-category-pre.vercel.app/)
-[![Frontend](https://img.shields.io/badge/GitHub-Frontend_Repo-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/Frontend_for_Insurance_Category_prediction)
-[![Backend](https://img.shields.io/badge/GitHub-Backend_Repo-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/Insurance_Premium_Predictor_End_To_End)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 NeuroPalette
-**Neural Style Transfer Web App**
-
-> *Turn your photos into Van Gogh paintings in your browser.*
-
-Deep learning meets art — blends content images with famous artistic styles using CNNs, served via Flask.
-
-**Stack:** `PyTorch` `CNNs` `Flask`
-
-[![Repo](https://img.shields.io/badge/GitHub-NeuroPalette-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/NeuroPalette)
-
----
-
-### 🖼️ Image Blending App
-**Real-time Interactive Image Blending**
-
-> *Dial in the perfect blend with live sliders.*
-
-Dynamic opacity-based image blending with a live preview UI.
-
-**Stack:** `Flask` `Image Processing`
-
-[![Repo](https://img.shields.io/badge/GitHub-Image_Blend-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/Image_Blending_App)
-[![Live](https://img.shields.io/badge/LIVE-Demo-ff6b6b?style=for-the-badge&logo=render&logoColor=white)](https://image-blending-app.onrender.com)
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧠 DocuMind AI
