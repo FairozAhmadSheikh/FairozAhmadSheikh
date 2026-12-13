@@ -79,28 +79,6 @@ Built an **intelligent multi-agent travel planning application** using LangGraph
 </td>
 
 
-<td width="50%" valign="top">
-
-### 🧠 DocuMind AI
-**RAG-Based Document Q&A System**
-
-> *Ask anything from your private docs — no hallucinations, just facts.*
-
-Built a full **Retrieval-Augmented Generation** pipeline that lets users interrogate PDFs, DOCX, and TXT files with pinpoint accuracy using semantic vector search.
-
-**What's under the hood:**
-- 📥 Full pipeline: ingest → chunk → embed → index → retrieve → generate
-- 🔍 Semantic similarity search with **top-k retrieval tuning**
-- 💬 Chat memory for **context-aware multi-turn conversations**
-- 🎛️ Configurable chunk sizes for speed/accuracy tradeoffs
-- 🖥️ Clean **Streamlit UI** with drag-and-drop file uploads
-
-**Stack:** `LangChain` `OpenAI API` `Pinecone / Chroma` `Streamlit` `NLP`
-
-[![Repo](https://img.shields.io/badge/GitHub-LangChainRAGPiecone-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/FairozAhmadSheikh/LangChain_RAG_Piecone)
-
-</td>
-<td width="50%" valign="top">
 
 ### 🍔 Mini Food Vision
 **Food Image Classifier — 101 Classes**
